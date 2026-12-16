@@ -36,7 +36,3 @@ Brands want to know how people feel about their products and campaigns across so
 | `report/Sentiment_Analysis_Final_Report.pdf` | Final project report |
 | `presentation/Sentiment_Analysis_Final_Presentation.pptx` | Final presentation slides |
 | `proposal/Sentiment_Analysis_Project_Proposal.docx` | Original project proposal |
-
-## Team
-
-Group 3: Subash Lingam, Navya Sanniboina, Jaswanthi Adla, Rakesh Babu Chatragadda, Dheeraj Sukhavasi.
